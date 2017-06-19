@@ -1,7 +1,5 @@
 Welcome to the ConfigurationSectionDesigner wiki!
 
-! Documentation
-
 Select the topic you're interested in below:
 
 * [Installation](Installation)
