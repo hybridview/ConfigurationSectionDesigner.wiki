@@ -2,7 +2,7 @@
 
 If you do not already have a blank Configuration Section Designer in front of you, either [create a new project](Creating-a-new-Configuration-Section-Designer-project) or [add one to your existing project](Creating-a-new-Configuration-Section-Designer-diagram). You should have a blank designer like in the image below.
 
-![](wiki/Adding_elements_to_the_Configuration_Section_Designer_diagram_blank-csd.png)
+![](Adding_elements_to_the_Configuration_Section_Designer_diagram_blank-csd.png)
 
 ## Setting namespaces
 
@@ -14,7 +14,7 @@ The namespace you set here will be used as the default namespace in which to pla
 
 Open the toolbox if it's not already open. You do this by selecting **View -> Toolbox**. The toolbox will have a group called "Configuration Section Designer" which contains the kinds of elements we can use. Let's add a section, an element collection and two elements. Name the section "TutorialSection", the collection "Foobars", and the two elements "Tutorial" and "Foobar". Your diagram should now look something approximately like the image below.
 
-![](wiki/Adding_elements_to_the_Configuration_Section_Designer_diagram_added-elements.png)
+![](Adding_elements_to_the_Configuration_Section_Designer_diagram_added-elements.png)
 
 ## Configuring element collections
 
@@ -22,7 +22,7 @@ Not too bad, huh? However, there's still some work left before we can save witho
 
 Finally, the element type of the collection needs to be given a key property. Right click the _Attributes_ compartment on the _Foobar_ element and select **Add new Attribute**. Name it "Key". In the _Properties_ pane for the attribute, set the _IsKey_ attribute to true and the _Type_ attribute to _String_. Save the diagram. It should save without any errors. Your diagram will now look like in the image below.
 
-![](wiki/Adding_elements_to_the_Configuration_Section_Designer_diagram_collection-done.png)
+![](Adding_elements_to_the_Configuration_Section_Designer_diagram_collection-done.png)
 
 **Tangent:** You will probably get the same warnings that are showing up in my error list sooner or later. These are safe to ignore, I'm not going to bore you with the details, but they are caused by attempting to store things in XML in a way that cannot be expressed with an XML schema. Again, just ignore them.
 
@@ -34,10 +34,10 @@ The last thing we need to do is make the _Tutorial_ element and _Foobars_ collec
 
 In any case, we are done, you should have a diagram that looks approximately like the one in the image below:
 
-![](wiki/Adding_elements_to_the_Configuration_Section_Designer_diagram_diagram-done.png)
+![](Adding_elements_to_the_Configuration_Section_Designer_diagram_diagram-done.png)
 
 And there you have it. What's next? For starters, you may want to take a look at the generated code, XML schema and sample configuration files. You find these by expanding the Configuration Section Designer node. (If you're using Visual Basic, you'll need to enable **Show All Files** in order to see the generated files. Generated files are hidden by default in Visual Basic.)
 
-![](wiki/Adding_elements_to_the_Configuration_Section_Designer_diagram_csd-tree.png)
+![](Adding_elements_to_the_Configuration_Section_Designer_diagram_csd-tree.png)
 
 Need even more to do? Try adding more attributes and elements. Explore the different settings on the different kinds of elements.

@@ -12,19 +12,19 @@ To install this application, you must be logged in on an Administrator account. 
 
 To install the Configuration Section Designer you must start the installation from an elevated command prompt. To start an elevated command prompt, open the start menu, and in the search field, type "cmd". The file "cmd.exe" should appear.
 
-![](wiki/Installation_start-cmd.png)
+![](Installation_start-cmd.png)
 
 Right-click the file and select "Run as administrator".
 
-![](wiki/Installation_cmd-runas-admin.png)
+![](Installation_cmd-runas-admin.png)
 
 Unless disabled, a User Account Control dialog will show up to confirm that you want to run the command prompt in an elevated state. Select "Yes". In the command prompt that now showed up, enter the full path to the installation file you extracted earlier. To get the full path, right click the ConfigurationSectionDesigner.msi file from before, and select "Properties". The "Location" field will have the path to the folder the file is in.
 
-![](wiki/Installation_msi-location.png)
+![](Installation_msi-location.png)
 
  Mark the text, copy it, and paste it into the command prompt. At the end of the pasted text, add "\ConfigurationSectionDesigner.msi" and press ENTER.
 
-![](wiki/Installation_cmd-run-msi.png)
+![](Installation_cmd-run-msi.png)
 
 The installation should now start. When the installation is finished, you may close the command prompt window. Congratulations, you now have the Configuration Section Designer on your system.
 

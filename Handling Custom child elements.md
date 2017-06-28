@@ -10,10 +10,10 @@ In addition to generating this code, it also indicates in the generated XML Sche
 
 Suppose your configuration has a logger element and that a logger is instantiated through reflection in your application. That logger instance then parses the inner XML to define its settings.
 
-{code:xml}
+```xml
 <logger type="Logging.FileLogger, CustomLoggingAssembly">
   <fileOptions filename="c:\log.txt" buffered="true" />
 </logger>
-{code:xml}
+```
 
-The <fileOptions> tag is something that only the FileLogger class would know about. One might as well put in another logger type that does not use the <fileOptions>, but instead use <databaseOptions>. Clearly, the child element is custom _depending on the logger type_. We cannot decide on how this section's child elements work at design-time.
+The *fileOptions* tag is something that only the FileLogger class would know about. One might as well put in another logger type that does not use the *fileOptions*, but instead use *databaseOptions*. Clearly, the child element is custom _depending on the logger type_. We cannot decide on how this section's child elements work at design-time.

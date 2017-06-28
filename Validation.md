@@ -16,9 +16,9 @@ Thus, we're going to set the Invalid Characters property to "\/:*?"<>|". Our Fil
 
 The final step is just creating a configuration element that has a String property, and set its _Validator_ property to _FileNameValidator_. If you take a look at the generated code, you'll see this added to the property you set the validator on:
 
-{code:c#}
+```cs
 [global::System.Configuration.StringValidatorAttribute(InvalidCharacters="\\/:*?\"<>](_,-MaxLength=255,-MinLength=0))
-{code:c#}
+```
 
 That's how you create and use ordinary validators. (**NOTE**: The rules for valid file names in Windows are actually quite a bit more complicated than this, and cannot be expressed using a simple _StringValidator_.)
 
@@ -28,7 +28,7 @@ Sometimes, the functionality of the built-in validators are not enough. The type
 
 Add a _Callback Validator_ and name it "PrimeValidator". It only has one property, _Callback_. This is the name of the method you want to do the property validation in. Let's name it "Prime". When you check the generated code, you'll see a class named _PrimeValidatorCallbackValidatorClass_ with a method called _PrimeCallback_. In this method, a call to _Prime_ is being made. This is the method you named in the _Callback_ property. Create a new file and paste the suggested implementation in the comments of the _PrimeCallback_ in. Then, write your validation code. The convention is that you throw an _ArgumentException_ if you come across an invalid value. This is my validation code for the primes under 100:
 
-{code:c#}
+```cs
 namespace Tutorial
 {
     public partial class PrimeValidatorCallbackValidatorClass
@@ -77,6 +77,6 @@ namespace Tutorial
         }
     }
 }
-{code:c#}
+```
 
 And that's more or less what there is to say about validators. I hope you find them useful.
