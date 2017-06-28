@@ -1,6 +1,7 @@
-# Project moving to GITHUB due to CodePlex closure!
+# Project moved from CodePlex due to upcoming closure.
 
-[https://github.com/hybridview/ConfigurationSectionDesigner](https://github.com/hybridview/ConfigurationSectionDesigner)
+While CodePLex is still online, you can check out source code history, bug reports, and discussions by going to:
+[https://csd.codeplex.com/](https://csd.codeplex.com/)
 
 
 # Project Description
