@@ -1,7 +1,10 @@
+## Visual Studio 2015
++ Download and install [Modeling SDK for Microsoft Visual Studio 2015](https://www.microsoft.com/en-au/download/details.aspx?id=48148)
+
 ## Visual Studio 2013
-+ Download and Install the Visual Studio 2013 SDK [http://www.microsoft.com/en-us/download/details.aspx?id=40758](http://www.microsoft.com/en-us/download/details.aspx?id=40758)
-+ Download and Install the Visual Studio 2013 Visualization and Modeling SDK [http://www.microsoft.com/en-us/download/details.aspx?id=40754](http://www.microsoft.com/en-us/download/details.aspx?id=40754)
-+ Download and Install MS Build Community Tasks [https://github.com/loresoft/msbuildtasks](https://github.com/loresoft/msbuildtasks) _See note *1 below for details._
++ Download and install the [Visual Studio 2013 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=40758)
++ Download and install the [Visual Studio 2013 Visualization and Modeling SDK](http://www.microsoft.com/en-us/download/details.aspx?id=40754)
++ Download and install [MS Build Community Tasks](https://github.com/loresoft/msbuildtasks) _See note *1 below for details._
 + Download the Latest Source Code
 
 ## Visual Studio 2012
